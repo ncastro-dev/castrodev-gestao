@@ -6,7 +6,7 @@
 
 Feito para autônomos, prestadores de serviço e pequenos comércios que querem parar de controlar tudo no papel.
 
-### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe)
+### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/OrderForte-Setup.exe)
 
 Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
@@ -59,7 +59,7 @@ Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Atualização automática: a versão nova chega sozinha e mantém os seus dados.
 
 ## Como instalar
-1. [Baixe o instalador](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe) e abra o arquivo.
+1. [Baixe o instalador](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/OrderForte-Setup.exe) e abra o arquivo.
 2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. O programa abre sozinho e cria um atalho na área de trabalho.
 4. Entre com a sua conta. Se ainda não tem, crie em [orderforte.com](https://orderforte.com/criar-conta.html).
