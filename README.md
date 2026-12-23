@@ -8,7 +8,7 @@ Feito para autônomos, prestadores de serviço e pequenos comércios que querem 
 
 ### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe)
 
-Versão 1.0.1 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+Versão 1.0.2 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ## O que o programa faz
 
@@ -49,6 +49,7 @@ Versão 1.0.1 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ### Do seu jeito
 - Modo escuro e modo claro.
+- Dez moedas: real, dólar americano, euro, libra, yuan, dólar canadense, dólar australiano, franco suíço, peso mexicano e dólar de Hong Kong.
 - Em português, inglês, espanhol, francês e chinês. Os documentos podem sair em um idioma diferente do programa.
 - Atualização automática: a versão nova chega sozinha e mantém os seus dados.
 
@@ -63,7 +64,7 @@ Versão 1.0.1 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 3. Em **Pedidos e orçamentos**, crie o primeiro orçamento, salve e clique em **Ver documento**.
 
 ## Bom saber
-- Os valores aparecem sempre em reais (R$), em qualquer idioma.
+- Trocar a moeda muda o símbolo e o formato. Os valores já lançados não são convertidos.
 - Os textos que você digita não são traduzidos.
 - Os documentos não têm valor fiscal: o programa não emite nota fiscal.
 - Os dados ficam em um computador só, sem sincronizar com celular ou com outro PC.
