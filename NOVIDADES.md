@@ -2,6 +2,14 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## 1.2.0
+- Seus dados agora ficam na sua conta: entre em outro computador e está tudo lá.
+- Para usar o programa é preciso entrar na conta. Quem já usava pode levar os dados deste computador para ela.
+- Sem internet, dá para consultar e gerar documentos. Para salvar, é preciso estar conectado.
+- Plano Grátis com 10 pedidos novos por mês e plano Pro sem limite. A conta nova começa com 14 dias de Pro.
+- Se dois computadores mudarem o mesmo cadastro, o programa avisa antes de gravar por cima.
+- Na tela de entrada, "Manter conectado" faz o programa abrir direto na sua conta, sem pedir e-mail e senha de novo.
+
 ## 1.0.2
 - Escolha da moeda no menu, embaixo do idioma, com 10 opções: real, dólar, euro, libra, yuan e outras. Muda o símbolo e o formato, sem converter os valores.
 - Quantidade aceita ponto ou vírgula nas casas decimais: 1,5 e 1.5 são a mesma coisa.
