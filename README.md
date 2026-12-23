@@ -2,13 +2,13 @@
 
 # OrderForte
 
-**Orçamentos, pedidos, estoque, agenda e financeiro em um só programa, no seu computador.**
+**Orçamentos, pedidos, estoque, agenda e financeiro em um só programa.**
 
 Feito para autônomos, prestadores de serviço e pequenos comércios que querem parar de controlar tudo no papel.
 
 ### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe)
 
-Versão 1.0.2 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ## O que o programa faz
 
@@ -43,9 +43,14 @@ Versão 1.0.2 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Calendário com lembretes, visitas, contas a pagar e valores a receber.
 
 ### Segurança dos dados
-- Seus dados ficam no seu computador e não são enviados para nenhum servidor.
-- Funciona sem internet. Ela só é usada para atualizar o programa e abrir o WhatsApp.
-- Cópia de segurança automática todos os dias, cópia manual para pendrive e restauração.
+- Seus dados ficam na sua conta: trocou de computador, é só entrar e está tudo lá. Até 2 computadores por conta.
+- Sem internet, dá para consultar e gerar documentos. Para salvar, é preciso estar conectado.
+- Cópia de segurança automática todos os dias no servidor, cópia manual para pendrive e restauração.
+
+### Planos
+- **Grátis:** 10 pedidos novos por mês, com todas as funções.
+- **Pro:** pedidos sem limite. O preço de hoje está em [orderforte.com](https://orderforte.com). A conta nova começa com 14 dias de Pro, sem cartão.
+- A conta é criada em [orderforte.com](https://orderforte.com).
 
 ### Do seu jeito
 - Modo escuro e modo claro.
@@ -57,6 +62,7 @@ Versão 1.0.2 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 1. [Baixe o instalador](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe) e abra o arquivo.
 2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
 3. O programa abre sozinho e cria um atalho na área de trabalho.
+4. Entre com a sua conta. Se ainda não tem, crie em [orderforte.com](https://orderforte.com/criar-conta.html).
 
 ## Primeiros passos
 1. Em **Configurações**, preencha os dados da empresa e coloque o seu logo.
@@ -67,8 +73,8 @@ Versão 1.0.2 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Trocar a moeda muda o símbolo e o formato. Os valores já lançados não são convertidos.
 - Os textos que você digita não são traduzidos.
 - Os documentos não têm valor fiscal: o programa não emite nota fiscal.
-- Os dados ficam em um computador só, sem sincronizar com celular ou com outro PC.
-- As cópias automáticas ficam no mesmo computador. Uma vez por semana, faça uma cópia em pendrive ou na nuvem, em **Configurações**.
+- O programa é só para Windows. Ainda não há versão para celular.
+- Se quiser guardar uma cópia dos seus dados, use **Fazer backup agora**, em **Configurações**.
 
 ---
 Desenvolvido por CastroDev.
