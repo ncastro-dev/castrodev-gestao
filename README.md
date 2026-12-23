@@ -1,7 +1,73 @@
-# CastroDev Gestão
+<img src="icone.png" width="96" alt="">
 
-Programa de Windows para orçamentos, pedidos, estoque, agenda e financeiro.
+# OrderForte
 
-[Baixar o instalador](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe)
+**Orçamentos, pedidos, estoque, agenda e financeiro em um só programa, no seu computador.**
 
-O programa se atualiza sozinho. Se o Windows mostrar um aviso ao instalar, clique em "Mais informações" e em "Executar assim mesmo".
+Feito para autônomos, prestadores de serviço e pequenos comércios que querem parar de controlar tudo no papel.
+
+### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe)
+
+Versão 1.0.1 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+
+## O que o programa faz
+
+### Orçamentos e pedidos
+- Orçamentos de serviços e produtos, com itens do catálogo ou digitados na hora.
+- Desconto em reais ou em porcentagem, acréscimo, validade, prazo, garantia e condições.
+- Acompanhamento do pedido: pendente, aguardando aprovação, em andamento, concluído ou cancelado.
+- Pagamento à vista, parcelado ou fiado.
+- Duplicar um pedido para reaproveitar em outro cliente.
+
+### Documentos prontos para o cliente
+- Orçamento, ordem de serviço, pedido de venda, nota de serviço, nota de venda, laudo técnico, lista de materiais e recibo.
+- Saem com o seu logo, os dados da sua empresa, a sua assinatura e a cor que você escolher.
+- Salve em PDF, imprima ou abra a conversa do cliente no WhatsApp com a mensagem pronta. Você anexa o PDF e envia.
+
+### Venda rápida
+- Venda de balcão com busca pelo nome ou por código de barras.
+- Cálculo de troco, venda fiado e baixa automática no estoque.
+
+### Clientes e catálogo
+- Cadastro de clientes com contato, endereço, observações e histórico de pedidos.
+- Produtos e serviços com preço, custo e unidade.
+- Controle de estoque com aviso de estoque baixo e registro de cada entrada e saída.
+
+### Financeiro
+- Contas a receber, em atraso e recebidas, com recebimento total ou parcial.
+- Despesas por categoria.
+- Dívidas recorrentes: informe o valor e por quantos meses, e o programa desconta todo mês.
+- Gráfico de entradas e saídas dos últimos 6 meses.
+
+### Agenda
+- Calendário com lembretes, visitas, contas a pagar e valores a receber.
+
+### Segurança dos dados
+- Seus dados ficam no seu computador e não são enviados para nenhum servidor.
+- Funciona sem internet. Ela só é usada para atualizar o programa e abrir o WhatsApp.
+- Cópia de segurança automática todos os dias, cópia manual para pendrive e restauração.
+
+### Do seu jeito
+- Modo escuro e modo claro.
+- Em português, inglês, espanhol, francês e chinês. Os documentos podem sair em um idioma diferente do programa.
+- Atualização automática: a versão nova chega sozinha e mantém os seus dados.
+
+## Como instalar
+1. [Baixe o instalador](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/CastroDev.Gestao-win-Setup.exe) e abra o arquivo.
+2. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso aparece porque o programa ainda não tem assinatura digital.
+3. O programa abre sozinho e cria um atalho na área de trabalho.
+
+## Primeiros passos
+1. Em **Configurações**, preencha os dados da empresa e coloque o seu logo.
+2. Em **Catálogo**, cadastre seus produtos e serviços.
+3. Em **Pedidos e orçamentos**, crie o primeiro orçamento, salve e clique em **Ver documento**.
+
+## Bom saber
+- Os valores aparecem sempre em reais (R$), em qualquer idioma.
+- Os textos que você digita não são traduzidos.
+- Os documentos não têm valor fiscal: o programa não emite nota fiscal.
+- Os dados ficam em um computador só, sem sincronizar com celular ou com outro PC.
+- As cópias automáticas ficam no mesmo computador. Uma vez por semana, faça uma cópia em pendrive ou na nuvem, em **Configurações**.
+
+---
+Desenvolvido por CastroDev.
