@@ -2,6 +2,12 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## 1.0.2
+- Escolha da moeda no menu, embaixo do idioma, com 10 opções: real, dólar, euro, libra, yuan e outras. Muda o símbolo e o formato, sem converter os valores.
+- Quantidade aceita ponto ou vírgula nas casas decimais: 1,5 e 1.5 são a mesma coisa.
+- Financeiro: as abas Despesas e A receber mostram também os próximos meses, com todas as parcelas.
+- Depois de cada atualização, uma janela mostra o que mudou. É só fechar para continuar.
+
 ## 1.0.1
 - O programa agora se chama OrderForte. Nada muda nos seus dados.
 - Programa em cinco idiomas: português, inglês, espanhol, francês e chinês. A troca fica no menu, à esquerda.
