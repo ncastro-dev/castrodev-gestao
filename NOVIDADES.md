@@ -2,6 +2,10 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## 1.4.0
+- Lucro por pedido: informe o custo de cada item e veja quanto sobra, no pedido, no Resumo e na aba Lucro do Financeiro. O custo não aparece para o cliente.
+- Assinatura do cliente: abra o documento, clique em Colher assinatura e o cliente assina na tela, com o dedo ou o mouse. Ele também pode assinar ao aprovar o orçamento pelo link.
+
 ## 1.3.0
 - Pix com valor pronto: depois de aprovado, o documento mostra o QR Code e o código com o valor da próxima parcela. Basta preencher a chave Pix em Configurações.
 - Quem cobrar hoje: o Resumo lista o que venceu ou vence hoje e os orçamentos sem resposta, com a mensagem do WhatsApp pronta.
