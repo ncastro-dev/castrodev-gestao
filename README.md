@@ -8,7 +8,7 @@ Feito para autônomos, prestadores de serviço e pequenos comércios que querem 
 
 ### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/OrderForte-Setup.exe)
 
-Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+Versão 1.3.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ## O que o programa faz
 
@@ -23,6 +23,8 @@ Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Orçamento, ordem de serviço, pedido de venda, nota de serviço, nota de venda, laudo técnico, lista de materiais e recibo.
 - Saem com o seu logo, os dados da sua empresa, a sua assinatura e a cor que você escolher.
 - Salve em PDF, imprima ou abra a conversa do cliente no WhatsApp com a mensagem pronta. Você anexa o PDF e envia.
+- Ou mande por link: o cliente abre no celular e aprova por lá.
+- Pix com valor pronto: depois de aprovado, o documento traz o QR Code e o código para copiar.
 
 ### Venda rápida
 - Venda de balcão com busca pelo nome ou por código de barras.
@@ -35,6 +37,7 @@ Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ### Financeiro
 - Contas a receber, em atraso e recebidas, com recebimento total ou parcial.
+- Quem cobrar hoje: o que venceu e os orçamentos sem resposta, com a mensagem do WhatsApp pronta.
 - Despesas por categoria.
 - Dívidas recorrentes: informe o valor e por quantos meses, e o programa desconta todo mês.
 - Gráfico de entradas e saídas dos últimos 6 meses.
@@ -43,7 +46,8 @@ Versão 1.2.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Calendário com lembretes, visitas, contas a pagar e valores a receber.
 
 ### Segurança dos dados
-- Seus dados ficam na sua conta: trocou de computador, é só entrar e está tudo lá. Até 2 computadores por conta.
+- Seus dados ficam na sua conta: trocou de computador, é só entrar e está tudo lá. Até 2 computadores e 2 navegadores por conta.
+- No celular, abra [orderforte.com/app](https://orderforte.com/app) com a mesma conta.
 - Sem internet, dá para consultar e gerar documentos. Para salvar, é preciso estar conectado.
 - Cópia de segurança automática todos os dias no servidor, cópia manual para pendrive e restauração.
 
