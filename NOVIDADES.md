@@ -2,6 +2,12 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## 1.3.0
+- Pix com valor pronto: depois de aprovado, o documento mostra o QR Code e o código com o valor da próxima parcela. Basta preencher a chave Pix em Configurações.
+- Quem cobrar hoje: o Resumo lista o que venceu ou vence hoje e os orçamentos sem resposta, com a mensagem do WhatsApp pronta.
+- Envie o orçamento por link no WhatsApp: o cliente abre no celular e aprova por lá.
+- O OrderForte também abre no navegador do celular, com a mesma conta: orderforte.com/app
+
 ## 1.2.0
 - Seus dados agora ficam na sua conta: entre em outro computador e está tudo lá.
 - Para usar o programa é preciso entrar na conta. Quem já usava pode levar os dados deste computador para ela.
