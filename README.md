@@ -8,7 +8,7 @@ Feito para autônomos, prestadores de serviço e pequenos comércios que querem 
 
 ### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/OrderForte-Setup.exe)
 
-Versão 1.3.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+Versão 1.4.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ## O que o programa faz
 
@@ -25,6 +25,7 @@ Versão 1.3.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 - Salve em PDF, imprima ou abra a conversa do cliente no WhatsApp com a mensagem pronta. Você anexa o PDF e envia.
 - Ou mande por link: o cliente abre no celular e aprova por lá.
 - Pix com valor pronto: depois de aprovado, o documento traz o QR Code e o código para copiar.
+- O cliente assina na tela, com o dedo ou o mouse, e a assinatura sai no documento.
 
 ### Venda rápida
 - Venda de balcão com busca pelo nome ou por código de barras.
@@ -38,6 +39,7 @@ Versão 1.3.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 ### Financeiro
 - Contas a receber, em atraso e recebidas, com recebimento total ou parcial.
 - Quem cobrar hoje: o que venceu e os orçamentos sem resposta, com a mensagem do WhatsApp pronta.
+- Lucro de cada pedido e do mês, a partir do custo dos itens.
 - Despesas por categoria.
 - Dívidas recorrentes: informe o valor e por quantos meses, e o programa desconta todo mês.
 - Gráfico de entradas e saídas dos últimos 6 meses.
