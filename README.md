@@ -8,7 +8,7 @@ Feito para autônomos, prestadores de serviço e pequenos comércios que querem 
 
 ### [⬇ Baixar para Windows](https://github.com/ncastro-dev/castrodev-gestao/releases/latest/download/OrderForte-Setup.exe)
 
-Versão 1.4.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
+Versão 1.5.0 · Windows 10 ou 11 (64 bits) · [O que mudou](NOVIDADES.md)
 
 ## O que o programa faz
 
