@@ -2,6 +2,12 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## 1.5.0
+- O lucro aparece como estimativa quando algum item está com o custo zerado.
+- O cadastro do cliente mostra quanto ele pagou e o que falta receber.
+- O editor guarda um rascunho no aparelho e oferece a recuperação ao reabrir o pedido.
+- No site, experimente um orçamento e simule o recebimento sem criar conta. No celular, o acesso pelo navegador vem primeiro.
+
 ## 1.4.0
 - Lucro por pedido: informe o custo de cada item e veja quanto sobra, no pedido, no Resumo e na aba Lucro do Financeiro. O custo não aparece para o cliente.
 - Assinatura do cliente: abra o documento, clique em Colher assinatura e o cliente assina na tela, com o dedo ou o mouse. Ele também pode assinar ao aprovar o orçamento pelo link.
